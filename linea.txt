@@ -1,0 +1,5 @@
+  # Hablotea: la primera foto es la limpia (inicio, lista y carrito); la ficha empieza en la segunda.
+  if sorted_media.size > 1 and sorted_media[1].preview_image.src contains '-1-portada'
+    assign sorted_media = sorted_media | slice: 1, sorted_media.size
+  endif
+
